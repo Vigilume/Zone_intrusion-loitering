@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Vigilume local dependencies
+/visual-perception/
+/.venv/
+
+# Datasets and generated outputs
+/datasets/
+/results/
+/tracking/
+/ground_truth/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Video files
+*.mp4
+*.avi
+*.mpg
+*.mpeg
+*.mov
+*.mkv
+*.webm
+
+# Local experiments and documentation drafts
+*.ipynb
+*.pptx
+*.zip
+
+# IDE and Python cache
+.vscode/
+__pycache__/

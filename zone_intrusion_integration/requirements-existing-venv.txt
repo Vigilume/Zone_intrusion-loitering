@@ -1,0 +1,10 @@
+# Zone Intrusion and offline execution dependencies.
+# Install using uv into your existing Python environment.
+# GUI-enabled OpenCV is required for interactive zone drawing.
+
+ultralytics
+shapely>=2.0,<3
+opencv-python>=4.8,<6
+numpy>=1.24
+PyYAML
+jsonschema
